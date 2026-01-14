@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lampu Lalu-Lintas</title>
+    <style>
+        body>div {
+            width: 100px;
+            height: 250px;
+            padding: 8px 0px;
+            background-color: grey;
+            border-radius: 16px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            align-items: center;
+        }
+        #red {
+            width: 80px;
+            height: 80px;
+            background-color: red;
+            border-radius: 16px;
+        }
+        #yellow {
+            width: 80px;
+            height: 80px;
+            background-color: black;
+            border-radius: 16px;
+        }
+        #green {
+            width: 80px;
+            height: 80px;
+            background-color: black;
+            border-radius: 16px;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <div id="red"></div>
+        <div id="yellow"></div>
+        <div id="green"></div>
+    </div>
+
+    <script>
+        const redLight = document.getElementById("red")
+        const yellowLight = document.getElementById("yellow")
+        const greenLight = document.getElementById("green")
+
+        window.setTimeout(()=> {
+            redLight.style.backgroundColor = "black";
+            yellowLight.style.backgroundColor = "yellow";
+        },3000)
+        window.setTimeout(()=> {
+            redLight.style.backgroundColor = "black";
+            yellowLight.style.backgroundColor = "black";
+            greenLight.style.backgroundColor = "green";
+        },5000)
+        window.setTimeout(()=> {
+            redLight.style.backgroundColor = "red";
+            yellowLight.style.backgroundColor = "black";
+            greenLight.style.backgroundColor = "black";
+        },8000)
+
+        window.setInterval(()=> {
+            window.setTimeout(()=> {
+            redLight.style.backgroundColor = "black";
+            yellowLight.style.backgroundColor = "yellow";
+        },3000)
+        window.setTimeout(()=> {
+            redLight.style.backgroundColor = "black";
+            yellowLight.style.backgroundColor = "black";
+            greenLight.style.backgroundColor = "green";
+        },5000)
+        window.setTimeout(()=> {
+            redLight.style.backgroundColor = "red";
+            yellowLight.style.backgroundColor = "black";
+            greenLight.style.backgroundColor = "black";
+        },8000)
+        },8000)
+        
+    </script>
+</body>
+</html>
